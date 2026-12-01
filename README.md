@@ -230,7 +230,7 @@ Implemented:
 | C5 | Yes | TRUE - witness [1,2,1,2,3] |
 | C6 bipartite | Yes | TRUE - witness [1,2,1,2,1,2] |
 
-**The stall point — greedy coloring obstacle:**
+**The stall point - greedy coloring obstacle:**
 
 FO(LFP) on ordered structures can compute the greedy chromatic
 number (a valid LFP formula along the linear order `<`). But greedy
