@@ -320,7 +320,7 @@ Attempt 6 attacks the CFI-LFP construction directly.
 
 ## About
 
-**Swirly Crop** - Low-level systems engineering, GPU drivers,
+**rigbylang** - Low-level systems engineering, GPU drivers,
 WebGL, server infrastructure, and apparently computational logic.
 
 This series is built in public as part of an ongoing research
