@@ -330,4 +330,4 @@ All C code compiles clean. All proofs are honest about where they fail.
 
 ---
 
-*Swirly Crop · P vs NP Deductive Series*
+*rigbylang · P vs NP Deductive Series*
